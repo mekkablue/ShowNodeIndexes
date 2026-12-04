@@ -13,9 +13,9 @@
 	<key>CFBundleName</key>
 	<string>ShowNodeIndexes</string>
 	<key>CFBundleShortVersionString</key>
-	<string>2.0.6</string>
+	<string>2.0.7</string>
 	<key>CFBundleVersion</key>
-	<string>9</string>
+	<string>10</string>
 	<key>UpdateFeedURL</key>
 	<string>https://raw.githubusercontent.com/mekkablue/ShowNodeIndexes/master/ShowNodeIndexes.glyphsReporter/Contents/Info.plist</string>
 	<key>productPageURL</key>
